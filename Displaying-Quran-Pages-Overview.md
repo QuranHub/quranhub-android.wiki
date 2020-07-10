@@ -1,4 +1,3 @@
-# Displaying Quran Pages Overview
 This is just a brief overview of the way we display the Quran pages images in the app and how we do things like aya selection & highlighting.
 
 ## 1. Displaying Quran Pages
