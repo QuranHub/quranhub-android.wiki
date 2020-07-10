@@ -9,7 +9,7 @@ Quran images are located at:
 Where _page_number_ ranges between 1 & 604, inclusive.
 
 ## 2. Quran Metadata DB
-![Aya table image](https://i.imgur.com/HfzRgnF.png)  
+![Aya table image](https://github.com/QuranHub/quranhub-android/blob/master/docs/images/wiki/quran_metadata_db_aya_columns.png)  
 _Aya table_
 
 The important columns to talk about in the Aya table are `x`, `y`, `xw` & `yw`.
@@ -19,7 +19,7 @@ The important columns to talk about in the Aya table are `x`, `y`, `xw` & `yw`.
 - `yw` Same as y, but for the Warsh images.
 
 As a side note here, the coordinates of the beginning of the aya aren’t specified as they can be inferred by being the end of the previous aya or by being the beginning of the page (i.e. top-right corner of the image).  
-![Quran aya coordinates image](https://i.imgur.com/GnmEv2U.png)  
+![Quran aya coordinates image](https://github.com/QuranHub/quranhub-android/blob/master/docs/images/wiki/quran_aya_coordinates.png)  
 _The coordinates of the aya number 2 as specified in Aya table for Hafs (Note the exact place of the small red dot)._
 
 Also, an additional note is that the Quran metadata DB doesn’t accurately match the images used either for Hafs or Warsh. That is why we need offsets & margins in our calculations to make it fit as seen in the app code.
@@ -80,5 +80,5 @@ while(y > prevY) {
 }
 ```
 
-![Verse highlight image](https://i.imgur.com/rhmUir8.png)  
+![Aya highlighting image](https://github.com/QuranHub/quranhub-android/blob/master/docs/images/wiki/aya_highlighting.png)  
 _Figure 3 Highlighting of aya number 2_
