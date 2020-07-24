@@ -4,5 +4,5 @@ Check the pages box for all the available wiki pages.
 
 <br />
 <p align="center"> 
-  <img src="https://www.quranhub.app/image/social_preview.jpg" alt="QuranHub Logo" width="75%">
+  <img src="https://www.quranhub.app/image/social_preview.jpg" alt="QuranHub Logo" width="100%">
 </p>
