@@ -1,1 +1,1 @@
-Website: https://www.quranhub.app/
+Website: [www.quranhub.app](https://www.quranhub.app/)
