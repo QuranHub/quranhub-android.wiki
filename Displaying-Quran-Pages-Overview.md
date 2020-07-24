@@ -1,12 +1,7 @@
-This is just a brief overview of the way we display the Quran pages images in the app and how we do things like aya selection & highlighting.
+This is just a brief overview of the way we display the Quran pages' images in the app and how we do things like aya selection & highlighting.
 
 ## 1. Displaying Quran Pages
-Quran images are lazy-loaded in a `ViewPager`. There’re two versions of images for the two popular recitations; Hafs & Warsh.  
-Quran images are located at:
-- For Hafs: http://quran.gplanet.tech/hafs/images/page_number.png
-- For Warsh: http://quran.gplanet.tech/warsh/images/page_number.png  
-
-Where _page_number_ ranges between 1 & 604, inclusive.
+Quran images are PNG images that are lazy-loaded in a `ViewPager`. Currently, there’re only two versions of images for the two popular recitations; Hafs & Warsh.  
 
 ## 2. Quran Metadata DB
 ![Aya table image](https://github.com/QuranHub/quranhub-android/blob/master/docs/images/wiki/quran_metadata_db_aya_columns.png)  
