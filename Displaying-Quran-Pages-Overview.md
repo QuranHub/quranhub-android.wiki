@@ -76,4 +76,4 @@ while(y > prevY) {
 ```
 
 ![Aya highlighting image](https://github.com/QuranHub/quranhub-android/blob/master/docs/images/wiki/aya_highlighting.png)  
-_Figure 3 Highlighting of aya number 2_
+_Highlighting of aya number 2_
